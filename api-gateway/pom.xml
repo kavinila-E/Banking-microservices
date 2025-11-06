@@ -1,0 +1,20 @@
+
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+ <modelVersion>4.0.0</modelVersion>
+ <parent>
+  <groupId>com.banking</groupId>
+  <artifactId>banking-microservices</artifactId>
+  <version>1.0.0</version>
+ </parent>
+ <artifactId>api-gateway</artifactId>
+ <dependencies>
+  <dependency>
+   <groupId>org.springframework.cloud</groupId>
+   <artifactId>spring-cloud-starter-gateway</artifactId>
+  </dependency>
+  <dependency>
+   <groupId>org.springframework.cloud</groupId>
+   <artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
+  </dependency>
+ </dependencies>
+</project>
